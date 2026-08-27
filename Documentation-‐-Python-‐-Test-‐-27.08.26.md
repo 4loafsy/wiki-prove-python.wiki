@@ -1,6 +1,6 @@
 # Prosjekt - Automatisk-backup Python skript.
 
-[PythonLogo](https://duckduckgo.com/?q=Python+logo&t=brave&ia=images&iax=images&iai=https%3A%2F%2F1000logos.net%2Fwp-content%2Fuploads%2F2020%2F08%2FPython-Logo.png)
+![PythonLogo](https://duckduckgo.com/?q=Python+logo&t=brave&ia=images&iax=images&iai=https%3A%2F%2F1000logos.net%2Fwp-content%2Fuploads%2F2020%2F08%2FPython-Logo.png)
 
 Dette prosjekten er om et enkelt Python-verktøy laget for å lage sikkerhetskopier automatisk av valgt mapper på en lokal server.
 
