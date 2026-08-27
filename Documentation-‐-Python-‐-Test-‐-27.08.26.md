@@ -1,1 +1,1 @@
-Prosjekt - Automatisk-backup Python skript.
+#Prosjekt - Automatisk-backup Python skript.
